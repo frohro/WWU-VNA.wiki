@@ -6,7 +6,8 @@ This project has been in development for a few years now; being worked on by Dr.
 
 # Initial Testing
 In order to begin testing, a PCB from a previous design team needed to be assembled and attached to an MSP432. Shown below is the schematic of the design and the PCB layout:
-![Smiley face!](images/JandA/PCB.png)
+[[/images/JandA/PCB.PNG|PCB design]]
+[[/images/JandA/Schematic.PNG|Schmatic]]
 
 # Initial Software Configuration
 The board needed to be tested after the build was complete to verify it was assembled correctly. Since the PCB is driven by the MSP432, which is a Texas Instruments development board, "Code Composer Studios", CCS, was used during software development. To get started, an "Energia" sketch designed by Dr. Frohne was imported to CCS, this allowed CCS to know exactly how the MSP432 development board is configured and its exact specifications. This is important because when writing code for the MSP432, if a specific component or GPIO pin is referenced, CCS needs to know where and how to send signals to the specified references. Next the MSP432 with the PCB attached is flashed with the VNA program designed by Dr.Frohne and the previous class. This software tells the MSP432 how to interact with any information that it receives and how to interact with PCB. To ensure that the PCB was assembled correctly and the software was properly flashed, an "Octave" script was run, which sends data to the VNA. To check whether the VNA is receiving the data, the ADC on the MSP432 can be measured in CCS. The ADC input is known as "ref" in the VNA software. During initial testing, the ref can be plotted in CCS and should look like a sine wave; showing the device was assembled correctly and properly flashed.
