@@ -6,8 +6,8 @@ This project has been in development for a few years now; being worked on by Dr.
 
 # Initial Testing
 In order to begin testing, a PCB from a previous design team needed to be assembled and attached to an MSP432. Shown below is the schematic of the design and the PCB layout:
-[[/images/JandA/PCB.PNG|PCB design]]
-[[/images/JandA/Schematic.PNG|Schematic]]
+[[/images/JandA/PCB04.PNG|PCB design]]
+[[/images/JandA/Schematic04.PNG|Schematic]]
 After building the PCB a first run of the software was done. Measurements were taken using the python script TestTime.py on the revision 0.4 board. It was found that the measurements were not very repeatable. This sparked testing on the board for various things. 
 ## ADC Accuracy
 The first tests that were done was to determine the accuracy of the ADC converter. This was done by putting a DC power supply into pins A14 and A13 on the MSP432P401R. Then running a python script to run the command (^TIME,1000000$) it collected the data that was sent back and took the standard deviation and average outlined in the table below.
