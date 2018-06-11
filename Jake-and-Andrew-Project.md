@@ -26,5 +26,11 @@ Therefore it was concluded that the ADC was not the issue since it was giving su
 The power supply for DC had a very low impedance which is not reflective of our board. Therefore it was a good test for the accuracy of the ADC but not not very characteristic of our board. The next test to be done would be to use a 50 Ohm sinusoidal source at varying IF frequencies in order to see how well the ADC will perform under conditions closer to that of our board. 
 
 # Noise
-
+## Shielding
+The simplest source of noise that we could think of was noise coming from the processor. Since the board is mounted above the MSP432 and many of the low pass filtering components are on the bottom of the revision 0.4 board it is possible that clocking frequency of the processor was leaking into the low pass filter. To test this theory a grounded piece of aluminum was placed in between the processor and the bottom of the board. One test using the [python](https://github.com/frohro/WWU-VNA/tree/master/Python/Test/TestTIme.py) script determined that there was a slight improvement. It was not investigated further as changes to the new board would just include moving all components on the bottom of the board to the top of the board. This was a very easy implementation and can be seen in revision 0.5. 
+### Conclusion
+The use of the aluminum foil shielding proved effective. Therefore, all components on the bottom of the board were moved to the top of the board to better establish a ground plate on the layer closest to the MSP432 processor. 
+### Suggestions
+The investigation of the aluminum foil test were not very extensive so for the future perhaps more concrete evidence could be found. 
+## Ferrite Beads
 [[/images/JandA/compare_new.PNG]]
