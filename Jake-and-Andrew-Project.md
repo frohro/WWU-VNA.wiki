@@ -41,9 +41,9 @@ During testing with the Spectrum Analyzer, we found at 500Hz, the aliases align 
 Changing the IF frequency improved our results significantly since 155Hz aliases don't align with the sampling frequency.
 ### Suggestions
 Although 155Hz had a great improvement in results, we still recommend that more testing be done to find the absolute optimal IF frequency by comparing the standard deviation of repeatability for each IF frequency tested.
+## Window Functions
 # New Board Design
 Our new board design had to include the implementations of how to fix the each of the issues that were potentially causing the non-repeatable measurements. To better implement the noise from the processor the components that were on the bottom of revision 0.4 were moved to the top. Then, to prevent noise getting into the ADC ferrite beads were placed in series with the input of the ADC. The rest of the changes were done in software. The hardware changes can be seen below.
-## Window Functions
 ### Schematic of Revision 0.5 (Jake and Andrew)
 [[/images/JandA/Schematic.PNG|Schematic]]
 ### PCB Layout of Revision 0.5 (Jake and Andrew)
