@@ -43,6 +43,15 @@ Changing the IF frequency improved our results significantly since 155Hz aliases
 ### Suggestions
 Although 155Hz had a great improvement in results, we still recommend that more testing be done to find the absolute optimal IF frequency by comparing the standard deviation of repeatability for each IF frequency tested.
 ## Window Functions
+After changing the IF frequency, we looked into using different window functions in in order to clean up some wide harmonic peaks.
+### No Window
+<img src="images/JandA/measured_noWindow.PNG" width="325" height="325"> <img src="images/JandA/reference_noWindow.PNG" width="325" height="325">
+### Hanning Window
+<img src="images/JandA/measured_hanning.PNG" width="325" height="325"> <img src="images/JandA/reference_hanning.PNG" width="325" height="325">
+### Blackman Window
+<img src="images/JandA/measured_blackman.PNG" width="325" height="325"> <img src="images/JandA/reference_blackman.PNG" width="325" height="325">
+### Bartlett Window
+<img src="images/JandA/measured_bartlet.PNG" width="325" height="325"> <img src="images/JandA/reference_bartlet.PNG" width="325" height="325">
 # New Board Design
 Our new board design had to include the implementations of how to fix the each of the issues that were potentially causing the non-repeatable measurements. To better implement the noise from the processor the components that were on the bottom of revision 0.4 were moved to the top. Then, to prevent noise getting into the ADC ferrite beads were placed in series with the input of the ADC. The rest of the changes were done in software. The hardware changes can be seen below.
 ### Schematic of Revision 0.5 (Jake and Andrew)
