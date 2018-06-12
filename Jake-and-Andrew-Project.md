@@ -11,7 +11,7 @@ In order to begin testing, a PCB from a previous design needed to be assembled a
 ### PCB Layout of Revision 0.4 (Original)
 [[/images/JandA/PCB04.PNG|PCB design]]
 ### Initial Hardware Troubleshooting
-After the PCB was assembled, software testing was conducted as described below; however, the reference channel was not receiving any information. First, the software was checked to ensure it was properly configured since it was possible that the data being sent to the board was not reaching the ADC due to not being configured properly; however, this didn't seem to be the case. Since the software seemed to be working properly the next step was to test the PCB at each test point. Testing showed proper waveforms on the oscilloscope at the first two test points and on the oscillator itself. However, when testing the pins on the mixer, the results were not as desired. It was found that there was a two solder bridges on the mixer and one solder bridge on the other mixer. Once the solder bridges were fixed, the correct data was now being measured in CCS. 
+After the PCB was assembled, software testing was conducted as described below; however, the ref was not receiving any information. First, the software was checked to ensure it was properly configured since it was possible that the data being sent to the board was not reaching the ADC due to not being configured properly; however, this didn't seem to be the case. Since the software seemed to be working properly the next step was to test the PCB at each test point. Testing showed proper waveforms on the oscilloscope at the first two test points and on the oscillator itself. However, when testing the pins on the mixer, the results were not as desired. It was found that there was a two solder bridges on the mixer and one solder bridge on the other mixer. Once the solder bridges were fixed, the correct data was now being measured in CCS. 
 ### Initial Software Configuration
 The board needed to be tested after the build was complete to verify it was assembled correctly. Since the PCB is driven by the MSP432, which is a Texas Instruments development board, "Code Composer Studios", CCS, was used during software development. To get started, an "Energia" sketch designed by Dr. Frohne was imported to CCS, this allowed CCS to know exactly how the MSP432 development board is configured and its exact specifications. This is important because when writing code for the MSP432, if a specific component or GPIO pin is referenced, CCS needs to know where and how to send signals to the specified references. Next the MSP432 with the PCB attached is flashed with the VNA program designed by Dr.Frohne and the previous class. This software tells the MSP432 how to interact with any information that it receives and how to interact with PCB. To ensure that the PCB was assembled correctly and the software was properly flashed, an "Octave" script was run, which sends data to the VNA. To check whether the VNA is receiving the data, the ADC on the MSP432 can be measured in CCS. The ADC input is known as "ref" in the VNA software. During initial testing, the ref can be plotted in CCS and should look like a sine wave; showing the device was assembled correctly and properly flashed. After being properly flashed the octave script [serial_test_time.m](https://github.com/frohro/WWU-VNA/tree/master/Octave/serial_test_time.m) can be run to produce graphs such as the ones shown below. One for the measured channel and one for the Reference channel. 
 
@@ -43,7 +43,7 @@ Changing the IF frequency improved our results significantly since 155Hz aliases
 ### Suggestions
 Although 155Hz had a great improvement in results, we still recommend that more testing be done to find the absolute optimal IF frequency by comparing the standard deviation of repeatability for each IF frequency tested.
 ## Window Functions
-After changing the IF frequency, we looked into using different window functions in in order to clean up some wide harmonic peaks.
+After changing the IF frequency, we looked into using different window functions in in order to clean up some wide harmonic peaks. For window testing we wanted consistent results to compare to our other improvements so we used the orginal PCB during window testing.
 ### No Window
 <img src="images/JandA/measured_noWindow.PNG" width="325" height="325"> <img src="images/JandA/reference_noWindow.PNG" width="325" height="325">
 ### Hanning Window
@@ -52,6 +52,10 @@ After changing the IF frequency, we looked into using different window functions
 <img src="images/JandA/measured_blackman.PNG" width="325" height="325"> <img src="images/JandA/reference_blackman.PNG" width="325" height="325">
 ### Bartlett Window
 <img src="images/JandA/measured_bartlet.PNG" width="325" height="325"> <img src="images/JandA/reference_bartlet.PNG" width="325" height="325">
+### Conclusion
+It appears to us that the Hanning window provides the best results. Thus, we will be using the Hanning window for future testing.
+### Suggestions
+As future designs change and different frequencies are used, we suggested revisiting each window function to ensure you're getting the best results. 
 # New Board Design
 Our new board design had to include the implementations of how to fix the each of the issues that were potentially causing the non-repeatable measurements. To better implement the noise from the processor the components that were on the bottom of revision 0.4 were moved to the top. Then, to prevent noise getting into the ADC ferrite beads were placed in series with the input of the ADC. The rest of the changes were done in software. The hardware changes can be seen below.
 ### Schematic of Revision 0.5 (Jake and Andrew)
