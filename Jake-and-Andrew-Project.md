@@ -45,7 +45,7 @@ Although 155Hz had a great improvement in results, we still recommend that more 
 ## Window Functions
 After changing the IF frequency, we looked into using different window functions in in order to clean up some wide harmonic peaks. For window testing we wanted consistent results to compare to our other improvements so we used the orginal PCB during window testing.
 ### No Window
-<img src="images/JandA/measured_noWindow.PNG" width="325" height="325"> <img src="images/JandA/reference_noWindow.PNG" width="325" height="325">
+<img src="images/JandA/Measured_noWindow.PNG" width="325" height="325"> <img src="images/JandA/reference_noWindow.PNG" width="325" height="325">
 ### Hanning Window
 <img src="images/JandA/measured_hanning.PNG" width="325" height="325"> <img src="images/JandA/reference_hanning.PNG" width="325" height="325">
 ### Blackman Window
