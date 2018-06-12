@@ -39,7 +39,7 @@ A ferrite bead or ferrite choke is a passive electric component that suppresses 
 
 <img src="images/JandA/measured_newPNG.PNG" width="325" height="325"> <img src="images/JandA/reference_new.PNG" width="325" height="325">
 ### Conclusion
-It is concluded that the ferrite beads did help; although perhaps not as much as expected. It is interesting to note that there is improvement on the reference channel and not the measured channel in comparison to revision 0.4. This perhaps is some clue to an issue that could be fixed.
+It is concluded that the ferrite beads did help; although perhaps not as much as expected.
 ### Suggestions
 Investigate the correct value for the ferrite beads that targets the undesired frequencies. 
 ## IF Frequency
