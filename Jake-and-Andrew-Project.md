@@ -18,7 +18,7 @@ The board needed to be tested after the build was complete to verify it was asse
 After building the PCB, fixing hardware issues, and the first run of the [software](https://github.com/frohro/WWU-VNA/tree/master/2018%20Simple%20VNA) was done. Measurements were taken using the python script [TestTime.py](https://github.com/frohro/WWU-VNA/tree/master/Python) on the revision 0.4 board. It was found that the measurements were not very repeatable. This sparked testing revision 0.4 for the accuracy of the ADC, noise from processor or other source, aliasing, and the efficiency of components used. 
 
 # ADC Accuracy
-The first test that was done was to determine the accuracy of the ADC converter. This was done by putting a DC power supply into pins A14 and A13 on the MSP432P401R. Then running a python script to run the command (^TIME,1000000$) and collect data from the MSP. Using the data it sent back a standard deviation and average were found at various input voltages and are outlined in the table below.
+The first test that was done was to determine the accuracy of the ADC converter. This was done by putting a DC power supply into pins A14 and A13 on the MSP432P401R. Then running a python script to run the command (^TIME,1000000$) and collect data from the MSP. Using the data it sent back a standard deviation and average were found at various input voltages and are outlined in the table.
 [[images/JandA/ADCTest.PNG]]
 ### Conclusion
 Therefore it was concluded that the ADC was not the issue since it was giving such accurate readings. 
@@ -33,4 +33,5 @@ The use of the aluminum foil shielding proved effective. Therefore, all componen
 ### Suggestions
 The investigation of the aluminum foil test were not very extensive so for the future perhaps more concrete evidence could be found. 
 ## Ferrite Beads
-[[/images/JandA/compare_new.PNG]]
+A ferrite bead or ferrite choke is a passive electric component that suppresses high frequency noise in electronic circuits. Ferrite beads employ high frequency current dissipation in a ferrite ceramic to build high frequency noise suppression devices. The use of a ferrite bead in the context of this board was to employ its high impedance properties in higher frequencies in order to supplement the low pass filter that already exists on revision 0.4. The beads were meant to reduce the noise coming into the ADC as well as any other place noise might occur. However, these ferrite beads were not a cure all as the values for them had to be chosen in such a way that targeted the noise frequencies we are experiencing. 
+<img src="images/JandA/compare_old.PNG" width="100" height="100">
