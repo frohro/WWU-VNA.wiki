@@ -37,9 +37,13 @@ The investigation of the aluminum foil test were not very extensive so for the f
 A ferrite bead or ferrite choke is a passive electric component that suppresses high frequency noise in electronic circuits. Ferrite beads employ high frequency current dissipation in a ferrite ceramic to build high frequency noise suppression devices. The use of a ferrite bead in the context of this board was to employ its high impedance properties in higher frequencies in order to supplement the low pass filter that already exists on revision 0.4. The beads were meant to reduce the noise coming into the ADC as well as any other place noise might occur. However, these ferrite beads were not a cure all as the values for them had to be chosen in such a way that targeted the noise frequencies we are experiencing. Due to a lack of time these values were not chosen specifically. Instead, a common value was used. 
 ## IF Frequency
 During testing with the Spectrum Analyzer, we found at 500Hz, the aliases align with the sampling frequency(8000Hz); this will cause poor measurements. This occurs because we are digitizing an analog signal and analyzing it in a Fourier analysis, the power contained in the frequencies above the Nyquist Frequency (half the sampling rate) of 4000Hz are added to the lower frequency components. These aliases are indistinguishable from lower frequency noise. To fix this problem, we worked with Dr.Frohne and changed the IF frequency up and found 155Hz to be much better. By changing the IF frequency to 155Hz we were able to decrease the effects of aliasing.
-
+### Conclusions
+Changing the IF frequency improved our results significantly since 155Hz aliases don't align with the sampling frequency.
+### Suggestions
+Although 155Hz had a great improvement in results, we still recommend that more testing be done to find the absolute optimal IF frequency by comparing the standard deviation of repeatability for each IF frequency tested.
 # New Board Design
 Our new board design had to include the implementations of how to fix the each of the issues that were potentially causing the non-repeatable measurements. To better implement the noise from the processor the components that were on the bottom of revision 0.4 were moved to the top. Then, to prevent noise getting into the ADC ferrite beads were placed in series with the input of the ADC. The rest of the changes were done in software. The hardware changes can be seen below.
+## Window Functions
 ### Schematic of Revision 0.5 (Jake and Andrew)
 [[/images/JandA/Schematic.PNG|Schematic]]
 ### PCB Layout of Revision 0.5 (Jake and Andrew)
