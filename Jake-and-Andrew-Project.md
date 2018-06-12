@@ -23,7 +23,7 @@ The first test that was done was to determine the accuracy of the ADC converter.
 ### Conclusion
 Therefore it was concluded that the ADC was not the issue since it was giving such accurate readings. 
 ### Suggestions
-The power supply for DC had a very low impedance which is not reflective of our board. Therefore it was a good test for the accuracy of the ADC but not not very characteristic of our board. The next test to be done would be to use a 50 Ohm sinusoidal source at varying IF frequencies in order to see how well the ADC will perform under conditions closer to that of our board. 
+The power supply had a very low impedance which is not reflective of our board. Therefore it was a good test for the accuracy of the ADC but not very characteristic of our board. The next test to be done would be to use a 50 Ohm sinusoidal source at frequencies varying between 0Hz to 600Hz in order to see how well the ADC will perform under conditions closer to that of our board. 
 
 # Noise
 ## Shielding
@@ -33,5 +33,6 @@ The use of the aluminum foil shielding proved effective. Therefore, all componen
 ### Suggestions
 The investigation of the aluminum foil test were not very extensive so for the future perhaps more concrete evidence could be found. 
 ## Ferrite Beads
-A ferrite bead or ferrite choke is a passive electric component that suppresses high frequency noise in electronic circuits. Ferrite beads employ high frequency current dissipation in a ferrite ceramic to build high frequency noise suppression devices. The use of a ferrite bead in the context of this board was to employ its high impedance properties in higher frequencies in order to supplement the low pass filter that already exists on revision 0.4. The beads were meant to reduce the noise coming into the ADC as well as any other place noise might occur. However, these ferrite beads were not a cure all as the values for them had to be chosen in such a way that targeted the noise frequencies we are experiencing. 
-<img src="images/JandA/compare_old.PNG" width="100" height="100">
+A ferrite bead or ferrite choke is a passive electric component that suppresses high frequency noise in electronic circuits. Ferrite beads employ high frequency current dissipation in a ferrite ceramic to build high frequency noise suppression devices. The use of a ferrite bead in the context of this board was to employ its high impedance properties in higher frequencies in order to supplement the low pass filter that already exists on revision 0.4. The beads were meant to reduce the noise coming into the ADC as well as any other place noise might occur. However, these ferrite beads were not a cure all as the values for them had to be chosen in such a way that targeted the noise frequencies we are experiencing. Due to a lack of time these values were not chosen specifically. Instead, a common value was used. 
+
+<img src="images/JandA/compare_old.PNG" width="450" height="450" title="Measured"> <img src="images/JandA/compare_old.PNG" width="450" height="450" title="Reference">
