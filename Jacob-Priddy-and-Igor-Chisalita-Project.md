@@ -22,8 +22,14 @@ We first thought we could improve the LPF on the old PCB by replacing all of the
 An new addition to the low pass filter was that we added an inductor. It was added in series in order to knock out some of the higher harmonics. If the inductor and capacitor of the LPF are picked properly, you can set the resonant frequency of the LC circuit in the LPF to help out harmonics of the intermediate frequency to be able to get a better range of measurements on the measured device. Since the input wave was a square wave the higher harmonics could be used for measurements instead of sending out a first harmonic at that frequency, so the goal of the LPF was to not cut off those frequencies too much.
 
 
+The new LPF cutoff frequency is about 1.1kHz and it steeply descends to gain of around - 140 dB. In comparison to the old LPF when we would see not as a steep descend, and it would only drop to about - 65 dB for the same frequency range of 100Hz to 100kHz. Also, the gain of the old LPF would start off at -9 dB. With new improvements we got it to start at 0 dB. On the old LPF we are stepping the forward resistor that made most of effect (pictured in the picture below) 
 
-The new LPF cutoff frequency is about 1.1kHz and it steeply descends to gain of around - 140 dB. In comparison to the old LPF when we would see not as a steep descend, and it would only drop to about - 65 dB for the same frequency range of 100Hz to 100kHz. Also, the gain of the old LPF would start off at -9 dB. With new improvements we got it to start at 0 dB.
+### Low Pass Filter New
+<img src="images/JandI/NewLPF.png" width="325" height="325">
+
+### Low Pass Filter Old
+<img src="images/JandI/OldLPF.png" width="325" height="325">
+
 
 ## Board Component Placement
 We tried to move all the components to the top side of the board. Placing all the components on the top side helped us reduce the interference from the clock on the micro controller by creating an isolation layer on the bottom.  We weren't able to place all of them, so we have few components on the bottom side, however they don’t interfere much, because they are used for digital communication which is much more forgiving when it comes to interference. It also should not interfere with measurements because they are on the I2C circuit. This unfortunately did not seem to help much. It may have been an improvement that we were not ready for yet, that could have been beneficial in the future one other noise is reduced.
@@ -47,10 +53,20 @@ Some of the benefits to sampling faster include reducing quantization noise, bec
 
 
 
-
-
 # Appendix
 
+### 
+<img src="images/JandI/FirstHarmonicTransferFunctionStandardDeviationvsMixingFrequencyNewBoard.png" width="325" height="325">
+
+### 
+<img src="images/JandI/FirstHarmonicTransferFunctionStandardDeviationvsMixingFrequencyOldBoard.png" width="325" height="325">
+
+
+### 
+<img src="images/JandI/FirstHarmonicTransferFunctionvsMixingFrequencyNewBoard.png" width="325" height="325">
+
+### 
+<img src="images/JandI/FirstHarmonicTransferFunctionvsMixingFrequencyOLdBoard.png" width="325" height="325">
 
 Python script output for all data points taken on the STDEV vs W_IF graphs for the new board:
 ***
