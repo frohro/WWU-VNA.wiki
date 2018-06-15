@@ -44,10 +44,15 @@ The base code that Dr. Frohne had provided had a default sample rate of 8kHz. Th
 A python script was written to ease the data collection. Also, the script would test the repeatability results for the VNA. As as result, we would receive data for the Mean, Standard Deviation and Variance for the magnitude and phase of the first four harmonics (the first, third, fifth, and seventh).
 
 ## Direct Memory Access (DMA)
-Some of the benefits to sampling faster include reducing quantization noise, because of the wider range of frequencies. DMA was implemented with a ping pong buffer on 2 channels, one for the reference pin, and one for the measured pin. The DMA fills up one buffer, and then swaps it out for the other one continuing on so that you do not need to stop while sampling. Although something seems to be wrong with this implementation as the first iteration at lower frequencies the first buffer swap (at higher frequencies this happens on more than one buffer swap) seems to cause a jump in the sampling, implying that it is not swapping out the buffers fast enough. Although the problem does not always manifest itself. When the problem does not manifest itself we get completely repeatable reslts down to about a .04V standard deviation.
+Some of the benefits to sampling faster include reducing quantization noise, because of the wider range of frequencies. DMA was implemented with a ping pong buffer on 2 channels, one for the reference pin, and one for the measured pin. The DMA fills up one buffer, and then swaps it out for the other one continuing on so that you do not need to stop while sampling. Although something seems to be wrong with this implementation as the first iteration at lower frequencies the first buffer swap (at higher frequencies this happens on more than one buffer swap) seems to cause a jump in the sampling, implying that it is not swapping out the buffers fast enough. Although the problem does not always manifest itself. When the problem does not manifest itself we get completely repeatable results down to about a .04V standard deviation.
 
 
+### DMA Results
+Using DMA we were able to get completely repeatable results when the buffer didn't glitch. Within a sample size of 20, the results were repeatable to about .04V between measurements. The magnitude standard deviation of the first harmonic was about 0.0004. This was accomplished using a sample rate of 50kHz on a laptop not plugged into a wall. There were 4096 points per sample.
 
+
+# Suggestions For Future Classes
+Get fix the DMA ping pong buffer implementation so that it does not break ever for higher sample rates in between switching buffers. Redesign the DC offset for the reference channel.
 
 
 
@@ -69,6 +74,7 @@ Some of the benefits to sampling faster include reducing quantization noise, bec
 ### 
 <img src="images/JandI/First Harmonic Transfer Function vs Mixing Frequency Old Board.png" width="325" height="325">
 
+The circuit tested on all measurements was a short circuit.
 
 Python script output for DMA while running off of a battery to minimize noise. Note the standard deviations of the ref, measured, and first harmonic at the bottom:
 ***
