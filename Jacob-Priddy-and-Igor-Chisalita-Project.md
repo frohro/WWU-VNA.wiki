@@ -24,11 +24,11 @@ An new addition to the low pass filter was that we added an inductor. It was add
 
 The new LPF cutoff frequency is about 1.1kHz and it steeply descends to gain of around - 140 dB. In comparison to the old LPF when we would see not as a steep descend, and it would only drop to about - 65 dB for the same frequency range of 100Hz to 100kHz. Also, the gain of the old LPF would start off at -9 dB. With new improvements we got it to start at 0 dB. On the old LPF we are stepping the forward resistor that made most of effect (pictured in the picture below) 
 
-### Low Pass Filter New
-<img src="images/JandI/New LPF.png" width="325" height="325">
+### Low Pass Filter New Frequency Response
+[[/images/JandI/New LPF.png|Low Pass Filter New Bode Plot]]
 
-### Low Pass Filter Old
-<img src="images/JandI/Old LPF.png" width="325" height="325">
+### Low Pass Filter Old Frequency Response
+[[/images/JandI/Old LPF.png|Low Pass Filter Old Bode Plot]]
 
 
 ## Board Component Placement
@@ -56,14 +56,13 @@ A python script was written to ease the data collection. Also, the script would 
 Some of the benefits to sampling faster include reducing quantization noise, because of the wider range of frequencies. DMA was implemented with a ping pong buffer on 2 channels, one for the reference pin, and one for the measured pin. The DMA fills up one buffer, and then swaps it out for the other one continuing on so that you do not need to stop while sampling. Although something seems to be wrong with this implementation as the first iteration at lower frequencies the first buffer swap (at higher frequencies this happens on more than one buffer swap) seems to cause a jump in the sampling, implying that it is not swapping out the buffers fast enough. Although the problem does not always manifest itself.
 
 ### DMA implemented Reference Channel fft on New Board sampling at 50kHz
-<img src="images/JandI/NewBoardDMAreffft.png" width="325" height="325">
+[[/images/JandI/NewBoardDMAreffft.png|FFT of DMA taken points on the new board on the reference channel]]
 
 ### DMA implemented Measured Channel fft on New Board sampling at 50kHz
-<img src="images/JandI/NewBoardDMAmeasfft.png" width="325" height="325">
+[[/images/JandI/NewBoardDMAmeasfft.png|FFT of DMA taken points on the new board on the measured channel]]
 
 ### Time response of sample that used DMA at 50kHz
-<img src="images/JandI/NewBoardDMATimeResp.png" width="325" height="325">
-
+[[/images/JandI/NewBoardDMATimeResp.png|Time Response of points taken with DMA acceleration]]
 
 # Suggestions For Future Classes
 Get fix the DMA ping pong buffer implementation so that it does not break ever for higher sample rates in between switching buffers. Redesign the DC offset for the reference channel.
