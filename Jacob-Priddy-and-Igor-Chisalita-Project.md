@@ -37,6 +37,15 @@ We tried to move all the components to the top side of the board. Placing all th
 ## Intermediate Frequency Value
 While working on the project, an interesting quirk came to our attention. The standard deviation (repeatability) of the results (at least of the transfer functions) seemed to be related to the intermediate frequency used. Our group then conduced some tests to graph the standard deviation of the first harmonic vs the F_IF for both our new and our old board. Refer to the bottom of this page for the actual value results, although it seemed that the optimal intermediate frequency varied for board, but spiked up after 1kHz. One reason for the variance is that the intermediate frequency lines up with the harmonics
 
+## Hardware Changes
+### Schematic of Revision 0.6 (JD and Igor's board)
+[[/images/JandI/Schematicgroup2.png|Schematic]]
+### PCB Layout of Revision 0.6 (JD and Igor's board)
+[[/images/JandI/PCBGroup2.png|PCB design]]
+### Actual board picture Rev 0.6 (JD and Igor's board)
+[[/images/JandI/ImageGroup2.png|Physical board]]
+
+
 # Software Improvements
 The base code that Dr. Frohne had provided had a default sample rate of 8kHz. This is not high enough, as any passive low pass filters that we tried designing that let the first harmonic of the intermediate frequency of about 500Hz were able to have a high enough attenuation for frequencies at 4kHz and above. The best we were able to come up with was about -15 dB to -20 dB at 4 kHz. The filter we designed had a drop of about -15 dB at 4 kHz, which is the cutoff for what we can let through when sampling at 8kHz. So the sample rate needed to be brought up. The base code was able to get sample rates of upwards of 25kHz. This now brought the cutoff on our new low pass filter to 12.5kHz, which corresponded to a gain of -95 dB (according to LT spice simulation). This is much better for the implementation as those higher harmonics that can introduce aliasing are now so quiet. There are still plenty of benefits from sampling even faster which led us to implementing DMA.
 
@@ -44,10 +53,7 @@ The base code that Dr. Frohne had provided had a default sample rate of 8kHz. Th
 A python script was written to ease the data collection. Also, the script would test the repeatability results for the VNA. As as result, we would receive data for the Mean, Standard Deviation and Variance for the magnitude and phase of the first four harmonics (the first, third, fifth, and seventh).
 
 ## Direct Memory Access (DMA)
-Some of the benefits to sampling faster include reducing quantization noise, because of the wider range of frequencies. DMA was implemented with a ping pong buffer on 2 channels, one for the reference pin, and one for the measured pin. The DMA fills up one buffer, and then swaps it out for the other one continuing on so that you do not need to stop while sampling. Although something seems to be wrong with this implementation as the first iteration at lower frequencies the first buffer swap (at higher frequencies this happens on more than one buffer swap) seems to cause a jump in the sampling, implying that it is not swapping out the buffers fast enough. Although the problem does not always manifest itself. 
-
-### DMA Results
-Using DMA we were able to get better results when the buffer didn't glitch. Within a sample size of 20, the results were repeatable to about  between measurements. The magnitude standard deviation of the first harmonic was about 0.0004. This was accomplished using a sample rate of 50kHz on a laptop not plugged into a wall. There were 4096 points per sample.
+Some of the benefits to sampling faster include reducing quantization noise, because of the wider range of frequencies. DMA was implemented with a ping pong buffer on 2 channels, one for the reference pin, and one for the measured pin. The DMA fills up one buffer, and then swaps it out for the other one continuing on so that you do not need to stop while sampling. Although something seems to be wrong with this implementation as the first iteration at lower frequencies the first buffer swap (at higher frequencies this happens on more than one buffer swap) seems to cause a jump in the sampling, implying that it is not swapping out the buffers fast enough. Although the problem does not always manifest itself.
 
 ### DMA implemented Reference Channel fft on New Board sampling at 50kHz
 <img src="images/JandI/NewBoardDMAreffft.png" width="325" height="325">
