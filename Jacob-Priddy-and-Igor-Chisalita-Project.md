@@ -25,10 +25,10 @@ An new addition to the low pass filter was that we added an inductor. It was add
 The new LPF cutoff frequency is about 1.1kHz and it steeply descends to gain of around - 140 dB. In comparison to the old LPF when we would see not as a steep descend, and it would only drop to about - 65 dB for the same frequency range of 100Hz to 100kHz. Also, the gain of the old LPF would start off at -9 dB. With new improvements we got it to start at 0 dB. On the old LPF we are stepping the forward resistor that made most of effect (pictured in the picture below) 
 
 ### Low Pass Filter New
-<img src="images/JandI/NewLPF.png" width="325" height="325">
+<img src="images/JandI/New LPF.png" width="325" height="325">
 
 ### Low Pass Filter Old
-<img src="images/JandI/OldLPF.png" width="325" height="325">
+<img src="images/JandI/Old LPF.png" width="325" height="325">
 
 
 ## Board Component Placement
