@@ -4,7 +4,7 @@ Our group's focus was to design a new low pass filter for the vector network ana
 # Problem Scope
 The original passive low pass filter from the 2017 vector network analyzer was sending an intermediate frequency of close to 500 Hz. Based on group 2's research, 500 Hz was a frequency that was heavily affected by radio frequency mixing. Group 2's research also pointed to 250 Hz as a good intermediate frequency target. Therefore our group wanted to design a new low pass filter that caused an intermediate frequency of around 250 Hz.
 
-# Initial Design
+# Design
 Our first couple of attempts at a redesign of the low pass filter were all passive. Originally we wanted to use the space on our current PCB. We did not want to redesign an entire PCB. However the PCB on hand only had contacts to support a passive filter of the fourth order. After trying many different configurations, the way the original passive RC low-pass filter was set up, we began to mess with some of the values of the resistors and capacitors. However, we felt that this type of filter was not ideal and could be made better using an active component. So looking into active low-pass filters, we found many different types of designs of filters such as Sallen-key, Cheby-Chev, Butterworth,... etc. We decided we wanted our filter to be 4th order so our gain can drop off at a steeper slope to make sure we cut off other unwated frequencies at a quicker rate. So we decided to use two of the same Sallen-Key 2nd Order Low-pass filter designs cascaded together using a non-inverting op-amps with unity gain setup. We decided to keep all of the resistors and capacitors used in the filters to be the same to be easier for calculations, costs and setup convenience.
 
 # Stuggles
