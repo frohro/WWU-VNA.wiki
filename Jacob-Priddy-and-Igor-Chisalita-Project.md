@@ -37,9 +37,17 @@ Some of the benefits to sampling faster include reducing quantization noise, bec
 
 
 
+
+
+
+
+
+
+
+# Appendix
+
+
 Python script output for all data points taken on the STDEV vs W_IF graphs for the new board:
-
-
 ***
 `
 Frequency = 10000000
