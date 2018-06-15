@@ -56,17 +56,17 @@ Some of the benefits to sampling faster include reducing quantization noise, bec
 # Appendix
 
 ### 
-<img src="images/JandI/FirstHarmonicTransferFunctionStandardDeviationvsMixingFrequencyNewBoard.png" width="325" height="325">
+<img src="images/JandI/First Harmonic Transfer Function Standard Deviation vs Mixing Frequency New Board.png" width="325" height="325">
 
 ### 
-<img src="images/JandI/FirstHarmonicTransferFunctionStandardDeviationvsMixingFrequencyOldBoard.png" width="325" height="325">
+<img src="images/JandI/First Harmonic Transfer Function Standard Deviation vs Mixing Frequency Old Board.png" width="325" height="325">
 
 
 ### 
-<img src="images/JandI/FirstHarmonicTransferFunctionvsMixingFrequencyNewBoard.png" width="325" height="325">
+<img src="images/JandI/First Harmonic Transfer Function vs Mixing Frequency New Board.png" width="325" height="325">
 
 ### 
-<img src="images/JandI/FirstHarmonicTransferFunctionvsMixingFrequencyOLdBoard.png" width="325" height="325">
+<img src="images/JandI/First Harmonic Transfer Function vs Mixing Frequency Old Board.png" width="325" height="325">
 
 Python script output for all data points taken on the STDEV vs W_IF graphs for the new board:
 ***
