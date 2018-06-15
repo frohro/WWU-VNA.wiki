@@ -7,6 +7,11 @@ This project has been in development for a few years now; being worked on by Dr.
 # General
 Our group much like the other groups had some troubles getting the original revision board going. Digging into the boards behavior, we found initially (with the help of Dr. Frohne) that one of the capacitors was wrong (C12 on the original 0.4 revision schematic from .01uF to 1nF). Once that capacitor value was fixed on the schematic we had to replace it on the physical board. Once we did that we started getting more coherent results. Although the numbers coming from the board were not very repeatable. This is a big problem, if the numbers are not repeatable, we cannot expect accurate results. The standard deviations were also terrible for the harmonic frequencies. Not even one significant digit of constant standard deviation. This of course was unacceptable. We originally thought the cause of this issue was from higher frequency interference, that introduced aliasing when we did our conversion at a sample rate of 500 Hz. To address these issues, we implemented several hardware and software changes discussed below.
 
+### Schematic of Revision 0.4 (Original)
+[[/images/JandA/Schematic04.PNG|Schematic]]
+### PCB Layout of Revision 0.4 (Original)
+[[/images/JandA/PCB04.PNG|PCB design]]
+
 # Hardware Improvements
 While testing it was also noted that repeatability would improve if you were disconnected from a switching power supply. For example when taking measurements on my laptop when it was plugged in, the results would be less repeatable than if it was running from the battery. This probably the DC offset coming into the measured channel needs to be beefed up to be come more resistant to interference.
 
