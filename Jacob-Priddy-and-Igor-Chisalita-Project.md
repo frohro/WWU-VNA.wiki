@@ -71,7 +71,7 @@ Some of the benefits to sampling faster include reducing quantization noise, bec
 
 Python script output for DMA while running off of a battery to minimize noise. Note the standard deviations of the ref, measured, and first harmonic at the bottom:
 ***
-`
+
 Frequency = 10000000000000
 
 Samples = 20
@@ -525,11 +525,11 @@ H5 Phase Variance: 2.488625943415792
 
 H7 Phase Variance: 114.54665091399504
 
-`
+
 
 Python script output for all data points taken on the STDEV vs W_IF graphs for the new board:
 ***
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -748,10 +748,10 @@ H1 Phase Variance: 0.04719359230424018
 H3 Phase Variance: 61.09019825259688
 H5 Phase Variance: 4637.355292385361
 H7 Phase Variance: 7560.394181540703
-`
+
 
 ***
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -970,10 +970,10 @@ H1 Phase Variance: 0.5695905230995574
 H3 Phase Variance: 49.551485830727216
 H5 Phase Variance: 210.0176132622929
 H7 Phase Variance: 2973.2471784890786
-`
+
 
 ***
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -1192,10 +1192,10 @@ H1 Phase Variance: 0.40143743422505984
 H3 Phase Variance: 16.84935860325815
 H5 Phase Variance: 2765.131568180253
 H7 Phase Variance: 1738.0734566198344
-`
+
 
 ***
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -1414,9 +1414,9 @@ H1 Phase Variance: 0.02494089101412599
 H3 Phase Variance: 202.47406881738954
 H5 Phase Variance: 523.2444365794554
 H7 Phase Variance: 345.58615832459526
-`
+
 ***
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -1635,9 +1635,9 @@ H1 Phase Variance: 0.3779642407010273
 H3 Phase Variance: 6120.68834193423
 H5 Phase Variance: 2669.0223847378134
 H7 Phase Variance: 8127.193138236895
-`
+
 ***
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -1856,11 +1856,11 @@ H1 Phase Variance: 1188.7674945382473
 H3 Phase Variance: 1339.0405635060247
 H5 Phase Variance: 1705.3407874228403
 H7 Phase Variance: 203.20342308038272
-`
+
 
 ***
 
-`
+
 Frequency = 10000000
 Samples = 50
 Port = COM5
@@ -2349,9 +2349,9 @@ H1 Phase Variance: 0.5282598275271134
 H3 Phase Variance: 3647.146107915466
 H5 Phase Variance: 4752.169576675739
 H7 Phase Variance: 5047.887446048778
-`
+
 ***
-`
+
 Frequency = 10000000
 Samples = 50
 Port = COM5
@@ -2840,9 +2840,9 @@ H1 Phase Variance: 0.29297319715811393
 H3 Phase Variance: 110.16478699699643
 H5 Phase Variance: 4773.309747664437
 H7 Phase Variance: 5494.927214110868
-`
+
 ***
-`
+
 Frequency = 10000000
 Samples = 50
 Port = COM5
@@ -3331,10 +3331,10 @@ H1 Phase Variance: 0.7874569995985162
 H3 Phase Variance: 109.32138473580534
 H5 Phase Variance: 259.533207774138
 H7 Phase Variance: 198.64059136613554
-`
+
 
 ***
-`
+
 Frequency = 10000000
 Samples = 50
 Port = COM5
@@ -3823,11 +3823,11 @@ H1 Phase Variance: 0.01340293792830174
 H3 Phase Variance: 164.1771880557098
 H5 Phase Variance: 1760.8993743173594
 H7 Phase Variance: 1953.995254217672
-`
+
 
 Python script output for all data points taken on the STDEV vs W_IF graphs for the old (modified) board:
 ***
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -4046,9 +4046,9 @@ H1 Phase Variance: 0.04603129756661178
 H3 Phase Variance: 1692.980002721845
 H5 Phase Variance: 425.91244230331506
 H7 Phase Variance: 2555.405969382486
-`
+
 ***
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -4267,11 +4267,11 @@ H1 Phase Variance: 0.318415070716999
 H3 Phase Variance: 2767.341192380034
 H5 Phase Variance: 569.6770594588588
 H7 Phase Variance: 2997.051067620358
-`
+
 
 ***
 
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -4490,11 +4490,11 @@ H1 Phase Variance: 0.17441537915119693
 H3 Phase Variance: 6369.223203154674
 H5 Phase Variance: 1216.0652363597228
 H7 Phase Variance: 335.62480611830625
-`
+
 
 ***
 
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -4713,11 +4713,10 @@ H1 Phase Variance: 0.08582070899783086
 H3 Phase Variance: 5720.977337957217
 H5 Phase Variance: 777.5544533800551
 H7 Phase Variance: 2077.331165962844
-`
 
 ***
 
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -4936,9 +4935,9 @@ H1 Phase Variance: 0.3720194581906695
 H3 Phase Variance: 1901.469516730782
 H5 Phase Variance: 2103.6265426155906
 H7 Phase Variance: 5229.631984764639
-`
+
 ***
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -5157,9 +5156,9 @@ H1 Phase Variance: 7.544356589919944
 H3 Phase Variance: 428.6986762707227
 H5 Phase Variance: 594.7517801574381
 H7 Phase Variance: 74.80492152135831
-`
+
 ***
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -5378,9 +5377,9 @@ H1 Phase Variance: 72.9249793677542
 H3 Phase Variance: 839.1811202424611
 H5 Phase Variance: 721.0146528725442
 H7 Phase Variance: 62.59495616183997
-`
+
 ***
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -5599,9 +5598,9 @@ H1 Phase Variance: 2.3755453481708257
 H3 Phase Variance: 3080.377974774464
 H5 Phase Variance: 1944.4416310010613
 H7 Phase Variance: 345.7067432148691
-`
+
 ***
-`
+
 Frequency = 10000000
 Samples = 20
 Port = COM5
@@ -5820,9 +5819,9 @@ H1 Phase Variance: 0.7729821741242898
 H3 Phase Variance: 1817.7691517382239
 H5 Phase Variance: 2834.0608589681724
 H7 Phase Variance: 991.3706197197026
-`
+
 ***
-`
+
 Frequency = 10000000
 Samples = 50
 Port = COM5
@@ -6311,4 +6310,4 @@ H1 Phase Variance: 0.6089598842778264
 H3 Phase Variance: 6781.014605802738
 H5 Phase Variance: 5991.023148189837
 H7 Phase Variance: 4208.503841973599
-`
+
