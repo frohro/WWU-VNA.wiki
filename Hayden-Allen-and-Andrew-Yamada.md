@@ -8,7 +8,7 @@ The original passive low pass filter from the 2017 vector network analyzer was s
 Our first couple of attempts at a redesign of the low pass filter were all passive. Originally we wanted to use the space on our current PCB. We did not want to redesign an entire PCB. However the PCB on hand only had contacts to support a passive filter of the fourth order. After trying many different configurations, the way the original passive RC low-pass filter was set up, we began to mess with some of the values of the resistors and capacitors. However, we felt that this type of filter was not ideal and could be made better using an active component. So looking into active low-pass filters, we found many different types of designs of filters such as Sallen-key, Cheby-Chev, Butterworth,... etc. We decided we wanted our filter to be 4th order so our gain can drop off at a steeper slope to make sure we cut off other unwated frequencies at a quicker rate. So we decided to use two of the same Sallen-Key 2nd Order Low-pass filter designs cascaded together using a non-inverting op-amps with unity gain setup. We decided to keep all of the resistors and capacitors used in the filters to be the same to be easier for calculations, costs and setup convenience.
 
 ### 2017 Schematic of VNA (Original)
-
+![](images/HandA/original_sch.PNG)
 
 
 # Stuggles
