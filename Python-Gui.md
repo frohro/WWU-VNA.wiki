@@ -17,4 +17,8 @@ With this removed we can now select a comport as seen below.
 
 Once we started to communicate with the serial port we found that we were receiving back a Qbytearray. We had to add in the Qbytearray class to handle the Qbytearray that was returned when the serial port is called to read the data.
 
+# What needs to be done
+We are using Qbytearray to handle the returned data, however the returned data is just a bytearray, so we might need to change all instances in the script from bytearray to Qbytearray so that way we're dealing with a Qbytearray. Another option is to convert the returned data into a Qbytearray. Whichever is easier.
+
+After the Qbytearray returned data is dealt with, final debugging needs to be done to ensure all data is being handled correctly.
 we need to parse the data and store them into the respective containers that already exist in the gui
