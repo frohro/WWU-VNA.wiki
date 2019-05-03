@@ -1,0 +1,3 @@
+Here are some test plots from the v0.4 VNA of 2018.  The first is a plot of a Z0 load from 1 to 30MHz.![Smith Chart Results](http://fweb.wallawalla.edu/~frohro/VNA/v0.4/Z0_1_30MHz.png)
+The next is of a 20 Ohm resistor over the same frequency range  This was just a quarter watt resistor held in the end of the BNC connector and of course shows a little inductance. ![Smith Chart of the Result](http://fweb.wallawalla.edu/~frohro/VNA/v0.4/20_Ohms_1_30MHz.png)
+The next one is a 100 Ohm resistor with a bit shorter leads. ![](http://fweb.wallawalla.edu/~frohro/VNA/v0.4/100Ohms_1_30MHz.png)
