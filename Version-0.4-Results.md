@@ -6,7 +6,7 @@ The next plots are testing the isolation.  There is no connection between the TX
 
 The insertion loss was measured by putting a short coaxial cable between the input and output.  Here is the result between 1 and 100 MHz. ![](http://fweb.wallawalla.edu/~frohro/VNA/v0.4/no_cal_through_coax_1_100MHz_mag.png) The corresponding phase response shows the electrical length of the cable. ![](http://fweb.wallawalla.edu/~frohro/VNA/v0.4/no_cal_through_coax_1_100MHz_phase.png)
 
-A more rigorous test is connecting a length of coaxial cable to measure S_{11} for an open and short circuit.  This test shows problems.  ![](http://fweb.wallawalla.edu/~frohro/VNA/v0.4/Tan_BNC_Cable_Open_Far_End_1_100MHz.png)
+A more rigorous test is connecting a length of coaxial cable to measure S_{11} for an open and short circuit.  This test shows problems.  See for example, the open circuit test below.  ![](http://fweb.wallawalla.edu/~frohro/VNA/v0.4/Tan_BNC_Cable_Open_Far_End_1_100MHz.png)
 
 These problems could be with the standards used to calibrate the analyzer, but this analyzer should measure as a reference the open circuit voltage. See my analysis of the reflection bridge below.![](http://fweb.wallawalla.edu/~frohro/VNA/v0.4/Reflection%20Bridge%20Circuit%20Analysis.png) 
 The WxMaxima analysis of this circuit is:  ![](http://fweb.wallawalla.edu/~frohro/VNA/v0.4/Reflection%20Bridge%20WxMaxima%20Analysis.png)
